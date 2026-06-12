@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Glass Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-glow-container">
+        <div class="glow-blob blob1"></div>
+        <div class="glow-blob blob2"></div>
+    </div>
+
+    <div class="calculator-card" id="calcCard">
+        
+        <div class="calc-header">
+            <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">🌓</button>
+            <span class="panel-title">PREMIUM FX</span>
+            <button class="icon-btn" id="historyToggle" title="View History">🕒</button>
+        </div>
+
+        <div class="calc-screen">
+            <div class="screen-history" id="screenHistory"></div>
+            <div class="screen-current" id="screenCurrent">0</div>
+        </div>
+
+        <div class="calc-keypad-container">
+            
+            <div class="scientific-grid">
+                <button class="calc-btn sci-btn" data-sci="sin">sin</button>
+                <button class="calc-btn sci-btn" data-sci="cos">cos</button>
+                <button class="calc-btn sci-btn" data-sci="tan">tan</button>
+                <button class="calc-btn sci-btn" data-sci="sqrt">√</button>
+                <button class="calc-btn sci-btn" data-sci="pow">x²</button>
+            </div>
+
+            <div class="standard-grid">
+                <button class="calc-btn action-btn" data-action="clear">AC</button>
+                <button class="calc-btn action-btn" data-action="delete">DEL</button>
+                <button class="calc-btn action-btn" data-action="percent">%</button>
+                <button class="calc-btn operator" data-action="divide">÷</button>
+
+                <button class="calc-btn" data-num="7">7</button>
+                <button class="calc-btn" data-num="8">8</button>
+                <button class="calc-btn" data-num="9">9</button>
+                <button class="calc-btn operator" data-action="multiply">×</button>
+
+                <button class="calc-btn" data-num="4">4</button>
+                <button class="calc-btn" data-num="5">5</button>
+                <button class="calc-btn" data-num="6">6</button>
+                <button class="calc-btn operator" data-action="subtract">-</button>
+
+                <button class="calc-btn" data-num="1">1</button>
+                <button class="calc-btn" data-num="2">2</button>
+                <button class="calc-btn" data-num="3">3</button>
+                <button class="calc-btn operator" data-action="add">+</button>
+
+                <button class="calc-btn zero" data-num="0">0</button>
+                <button class="calc-btn" data-num=".">.</button>
+                <button class="calc-btn equals-btn" data-action="calculate">=</button>
+            </div>
+        </div>
+
+        <div class="history-panel" id="historyPanel">
+            <div class="history-header">
+                <span>Calculation History</span>
+                <button class="clear-hist-btn" id="clearHistoryBtn">Clear All</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <div class="empty-history">No calculations yet</div>
+            </div>
+            <button class="close-hist-btn" id="closeHistoryBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
